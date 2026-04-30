@@ -1,17 +1,17 @@
 - [x] create mesh
 - [x] create light
-- [ ] outliner
-- [ ] object properties
-- [ ] material properties
-- [ ] light properties
-- [ ] viewport shading modes
+- [x] outliner
+- [x] object properties
+- [x] material properties
+- [x] light properties
+- [x] viewport shading modes
 - [x] file import
 - [ ] import by url
 - [ ] drag'n'drop import
-- [ ] export file
+- [x] export file
 - [x] transform controls
 - [x] camera movement
-- [ ] render image
+- [x] render image
 - [ ] save screenshot, save screenshot (editor)
 - [ ] ui manual
 - [ ] export/save project
